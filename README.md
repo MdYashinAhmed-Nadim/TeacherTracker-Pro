@@ -15,9 +15,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/github/stars/yourusername/TeacherTracker?style=social" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/yourusername/TeacherTracker?style=social" alt="Forks"/>
-<img src="https://img.shields.io/github/watchers/yourusername/TeacherTracker?style=social" alt="Watchers"/>
+<img src="https://img.shields.io/github/stars/MdYashinAhmed-Nadim/TeacherTracker?style=social" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/MdYashinAhmed-Nadim/TeacherTracker?style=social" alt="Forks"/>
+<img src="https://img.shields.io/github/watchers/MdYashinAhmed-Nadim/TeacherTracker?style=social" alt="Watchers"/>
 
 </div>
 
@@ -159,7 +159,7 @@ flowchart TD
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/yourusername/TeacherTracker.git
+git clone https://github.com/MdYashinAhmed-Nadim/TeacherTracker.git
 cd TeacherTracker
 
 # 2️⃣ Create a virtual environment (recommended)
@@ -205,8 +205,8 @@ Contributions, issues, and feature requests are welcome!
 
 **Built with ❤️ and a lot of coffee ☕**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MdYashinAhmed-Nadim)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdyashinahmednadim/)
 
 <br/>
 
